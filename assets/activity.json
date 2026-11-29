@@ -1,39 +1,7 @@
 {
   "calendar": {
-    "totalContributions": 1253,
+    "totalContributions": 1254,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-11-23",
-            "contributionCount": 1
-          },
-          {
-            "date": "2025-11-24",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-11-25",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-11-26",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-11-27",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-11-28",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-11-29",
-            "contributionCount": 0
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1697,8 +1665,16 @@
             "contributionCount": 2
           }
         ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-11-29",
+            "contributionCount": 1
+          }
+        ]
       }
     ]
   },
-  "updated": "2026-11-28 10:35 UTC"
+  "updated": "2026-11-29 10:37 UTC"
 }
